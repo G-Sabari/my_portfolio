@@ -1174,7 +1174,32 @@ body.light .theme-toggle .icon-moon { display: block; }
   gap: 18px;
 }
 
-.edu-card { padding: 22px; }
+.edu-card { padding: 22px; display: flex; flex-direction: column; }
+.edu-highlight-primary {
+  border-color: rgba(59, 130, 246, 0.48);
+  background: linear-gradient(160deg, rgba(59, 130, 246, 0.1), var(--surface) 60%);
+  box-shadow: 0 12px 30px -16px rgba(59, 130, 246, 0.45);
+}
+.edu-highlight-hsc {
+  border-color: rgba(52, 211, 153, 0.36);
+  background: linear-gradient(160deg, rgba(52, 211, 153, 0.08), var(--surface) 60%);
+}
+.edu-muted { opacity: 0.88; }
+.edu-score-muted {
+  color: var(--text-secondary) !important;
+  background: rgba(148, 163, 184, 0.14) !important;
+}
+.edu-highlight-tag {
+  margin-top: auto;
+  padding-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--blue-light);
+}
+.edu-highlight-tag.hsc {
+  color: var(--emerald);
+}
 .edu-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
 .edu-period { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-muted); }
 .edu-score {
