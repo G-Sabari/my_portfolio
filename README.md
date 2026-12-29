@@ -19,6 +19,8 @@ B.Tech Information Technology (Honors) · Class of 2027 · CGPA **7.83 / 10**
 </div>
 
 ---
+🔗 **Live Portfolio:** https://sabarijavadeveloper.vercel.app/
+---
 
 ## 👋 About
 
